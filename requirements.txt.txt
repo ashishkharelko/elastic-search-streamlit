@@ -1,0 +1,5 @@
+streamlit==1.32.0
+elasticsearch==8.11.0
+pandas==2.1.4
+plotly==5.17.0
+faker==25.0.0  # For generating realistic sample data
